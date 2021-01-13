@@ -26,4 +26,4 @@ The APP supports functions showed below:
 
 The SCCL.app has been tested and can satisfy users' nomarl calculating requirements.
 
-`![](https://gitlab.cecs.anu.edu.au/u6718946/gp19s2/-/wikis/uploads/81c3813cccc18bddc7c5d36b5682bda9/Screenshot_1571389028.png)`
+![](https://gitlab.cecs.anu.edu.au/u6718946/gp19s2/-/wikis/uploads/81c3813cccc18bddc7c5d36b5682bda9/Screenshot_1571389028.png)
